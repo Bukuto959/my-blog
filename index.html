@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>我的个人博客</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- 头部导航 -->
+    <header class="header">
+        <div class="container">
+            <h1 class="logo">我的博客</h1>
+            <nav class="nav">
+                <a href="index.html" class="nav-link active">首页</a>
+                <a href="about.html" class="nav-link">关于我</a>
+                <button class="theme-toggle" id="themeToggle" title="切换主题">🌙</button>
+            </nav>
+        </div>
+    </header>
+
+    <!-- 主内容区 -->
+    <main class="main">
+        <div class="container">
+            <!-- 博客文章列表 -->
+            <section class="posts">
+                <!-- 英雄区域 -->
+                <div class="hero">
+                    <h1>欢迎来到我的博客</h1>
+                    <p>一个正在学习建站的新手，记录成长历程，分享技术心得</p>
+                    <a href="post1.html" class="hero-cta">开始阅读 →</a>
+                </div>
+
+                <article class="post-card">
+                    <h2 class="post-title">
+                        <a href="post1.html">欢迎来到我的博客</a>
+                    </h2>
+                    <p class="post-excerpt">
+                        这是我的第一篇博客文章。作为一个新手，我开始学习建站技术，希望通过这个博客记录我的学习历程...
+                    </p>
+                    <div class="post-meta">
+                        <span class="post-date">2026-01-14</span>
+                        <span class="post-tag">建站日记</span>
+                    </div>
+                    <a href="post1.html" class="read-more">阅读全文</a>
+                </article>
+
+                <article class="post-card">
+                    <h2 class="post-title">
+                        <a href="post2.html">HTML 入门基础</a>
+                    </h2>
+                    <p class="post-excerpt">
+                        HTML 是网页的骨架。今天我学习了 HTML 的基本结构，包括标题、段落、链接等常用标签...
+                    </p>
+                    <div class="post-meta">
+                        <span class="post-date">2026-01-15</span>
+                        <span class="post-tag">前端学习</span>
+                    </div>
+                    <a href="post2.html" class="read-more">阅读全文</a>
+                </article>
+
+                <article class="post-card">
+                    <h2 class="post-title">
+                        <a href="post3.html">CSS 让网页变好看</a>
+                    </h2>
+                    <p class="post-excerpt">
+                        HTML 负责结构，CSS 负责样式。学习了颜色、字体、布局等 CSS 知识后，网页终于变得漂亮了...
+                    </p>
+                    <div class="post-meta">
+                        <span class="post-date">2026-01-16</span>
+                        <span class="post-tag">前端学习</span>
+                    </div>
+                    <a href="post3.html" class="read-more">阅读全文</a>
+                </article>
+            </section>
+
+            <!-- 侧边栏 -->
+            <aside class="sidebar">
+                <div class="widget widget-about">
+                    <h3 class="widget-title">关于我</h3>
+                    <p class="widget-content">一个正在学习建站的新手，希望通过这个博客记录成长历程。</p>
+                </div>
+
+                <div class="widget widget-tags">
+                    <h3 class="widget-title">热门标签</h3>
+                    <ul class="tag-list">
+                        <li><a href="#">建站日记</a></li>
+                        <li><a href="#">前端学习</a></li>
+                        <li><a href="#">JavaScript</a></li>
+                        <li><a href="#">出海网站</a></li>
+                        <li><a href="#">设计优化</a></li>
+                    </ul>
+                </div>
+            </aside>
+        </div>
+    </main>
+
+    <!-- 回到顶部按钮 -->
+    <button class="back-to-top" id="backToTop" title="回到顶部">↑</button>
+
+    <!-- 页脚 -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2026 我的博客. 保留所有权利.</p>
+            <div class="footer-links">
+                <a href="#">首页</a>
+                <a href="#">关于我</a>
+                <a href="#">联系</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JavaScript -->
+    <script src="js/main.js"></script>
+</body>
+</html>
